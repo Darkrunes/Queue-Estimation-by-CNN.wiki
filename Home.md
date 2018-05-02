@@ -1,0 +1,27 @@
+Welcome to the Queue-Estimation-by-CNN wiki!
+Original YOLO Paper: https://arxiv.org/pdf/1506.02640.pdf
+A nice little overview talk: https://www.youtube.com/watch?v=NM6lrxy0bxs
+
+Personal Steps (everyone should do on their own):
+1. (optional) Get yo damn github educational package
+2. Sign up for aws
+3. watch some tutorials on how to upload a keras neural net or anything to an aws server and train it
+
+Our Job in steps:
+Creating YOLO
+1.
+Download some datasets we wish to train on that includes humans (yes thats your only constraint use multiple if you wish)
+2.
+Setup the basic architecture in the paper (can also look at tiny yolo, much smaller)
+3. 
+Figure out how to train the damn thing
+
+Interacting with videos/images
+1. Create a program that reads in images/videos (based on arguments)
+2. Function that calls the YOLO implementation in another file
+3. Function to interpret that correctly
+4. Write the number of people in the frame somewhere onto the video frame and output the frame
+
+
+Break down these steps further as you see fit.
+Add more links that will help us.
