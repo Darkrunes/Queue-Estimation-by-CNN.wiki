@@ -38,4 +38,6 @@ Break down these steps further as you see fit.
 Add more links that will help us.
 
 
+Someone elses yolo implementation can use as reference: https://github.com/experiencor/keras-yolo2
+
 Mentor Email: upul.senanayake@unsw.edu.au
