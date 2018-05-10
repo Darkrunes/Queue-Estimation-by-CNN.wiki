@@ -14,14 +14,16 @@ Personal Steps (everyone should do on their own):
 
 Our Job in steps:
 Creating YOLO
+Training Dataset: http://host.robots.ox.ac.uk/pascal/VOC/voc2012/VOCtrainval_11-May-2012.tar
+
 
 1.
 Download some datasets we wish to train on that includes humans (yes thats your only constraint use multiple if you wish)
 
 2.
 Setup the basic architecture in the paper (can also look at tiny yolo, much smaller)
-3. 
 
+3.
 Figure out how to train the damn thing
 
 Interacting with videos/images
