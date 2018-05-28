@@ -11,7 +11,7 @@ Personal Steps (everyone should do on their own):
 
 3. watch some tutorials on how to upload a keras neural net or anything to an aws server and train it
 
-
+https://drive.google.com/drive/folders/1Uo5CbOABqnu16mQ9vxXBdEaBOmTHuPRU?usp=sharing
 Our Job in steps:
 Creating YOLO
 
