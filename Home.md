@@ -44,6 +44,7 @@ Add more links that will help us.
 Someone elses yolo implementation can use as reference: https://github.com/experiencor/keras-yolo2
 
 videos:https://www.youtube.com/watch?v=aUdKzb4LGJI
+
 https://www.youtube.com/watch?v=7nIQv3K_-Qc
 
 this might be useful to see how to read in pascal voc: https://github.com/fizyr/keras-retinanet
